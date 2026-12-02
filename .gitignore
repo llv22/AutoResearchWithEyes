@@ -16,3 +16,14 @@ __pycache__/
 
 # Environment
 .env
+
+# LaTeX build outputs from test-compiling venue templates
+templates/**/*.aux
+templates/**/*.bbl
+templates/**/*.blg
+templates/**/*.fdb_latexmk
+templates/**/*.fls
+templates/**/*.log
+templates/**/*.out
+templates/**/*.pdf
+templates/**/*.synctex.gz
